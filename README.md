@@ -1,63 +1,39 @@
-# News Scraper API
+# News Scraper API — Node.js Article Extractor
 
-**News Scraper API** is a powerful and easy-to-use web scraping API built with **Express.js**, **Axios**, and **Cheerio**. It allows you to scrape and extract the latest news headlines, articles, and content from various news websites, providing a convenient way to gather information programmatically.
+[![GitHub stars](https://img.shields.io/github/stars/Sohranikhan/news-scraper-api?style=social)](https://github.com/Sohranikhan/news-scraper-api/stargazers) [![GitHub forks](https://img.shields.io/github/forks/Sohranikhan/news-scraper-api?style=social)](https://github.com/Sohranikhan/news-scraper-api/network/members)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## Table of Contents
+**Turn news pages into clean, structured JSON.**
 
-- [Overview](#overview)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Getting Started](#getting-started)
-- [Installation](#installation)
-- [Usage](#usage)
-- [API Endpoints](#api-endpoints)
-- [Contributing](#contributing)
-- [License](#license)
+## 📖 Overview
 
-## Overview
+A **Node.js news-scraper API** that fetches news pages and extracts headlines and article content into clean JSON responses — the data layer behind news aggregators, dashboards and alert bots.
 
-This API allows users to scrape news articles from various websites using a combination of **Express.js** for the server, **Axios** for making HTTP requests, and **Cheerio** for parsing and extracting data from HTML. The scraped data can include headlines, article summaries, publication dates, and more. It is ideal for developers looking to create news aggregators or analyze trends in real-time.
+## ✨ Features
 
-## Features
+- Headline and article extraction to JSON
+- Simple single-file Express-style service
+- Easy to extend with new sources
 
-- 📰 **Scrape Latest News**: Extract the latest headlines and articles from multiple news websites.
-- 🌐 **Multi-Site Support**: Customize the API to scrape data from different news sources.
-- 🚀 **Fast and Efficient**: Built with Axios and Cheerio for fast HTTP requests and HTML parsing.
-- 📅 **Extract Publication Dates**: Retrieve publication dates for each news article.
-- 🔍 **Search and Filter**: Easily filter news based on keywords or categories.
-- 🛠️ **Customizable**: Adjust the scraping logic to target specific elements on different websites.
+## 🚀 Getting Started
 
-## Technologies Used
-
-- **Express.js**: A Node.js framework for building the API.
-- **Axios**: For making HTTP requests to fetch the HTML content of news websites.
-- **Cheerio**: A jQuery-like library for parsing and extracting data from HTML.
-
-## Getting Started
-
-To get a local copy up and running, follow these simple steps:
-
-### Prerequisites
-
-- Node.js and npm installed on your machine.
-
-### Installation
-
-1. **Clone the repository**:
-
-   ```bash
-   git clone https://github.com/your-username/news-scraper-api.git
-
-### Navigate to the project directory:
-
+```bash
+git clone https://github.com/Sohranikhan/news-scraper-api.git
 cd news-scraper-api
-
-### Install dependencies:
-
 npm install
+node index.js
+```
 
-### Start the server:
+> Scrape responsibly: respect source sites' robots.txt, terms and copyright. Prefer official APIs where available.
 
-npm start
+## 🛠️ Tech Stack
 
-The server should be running on http://localhost:3000.
+Built with **Node.js, JavaScript**.
+
+## 🔍 Keywords
+
+news scraper API Node.js, article extractor JSON, web scraping news API example.
+
+---
+
+Built by [Amir Sohail](https://github.com/Sohranikhan) · ⭐ Star this repo if you find it useful! · Explore more projects on [my portfolio](https://github.com/Sohranikhan/Amir-Sohail-Full-Stack-Developer-Portfolio).
